@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/Drum-Machine/static/css/main.41dbaf75.css",
+    "main.js": "/Drum-Machine/static/js/main.ec30df18.js",
+    "static/js/453.624d7d80.chunk.js": "/Drum-Machine/static/js/453.624d7d80.chunk.js",
+    "static/media/fa-solid-900.woff2": "/Drum-Machine/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/fa-brands-400.woff2": "/Drum-Machine/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/fa-regular-400.woff2": "/Drum-Machine/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/Drum-Machine/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/Drum-Machine/index.html",
+    "main.41dbaf75.css.map": "/Drum-Machine/static/css/main.41dbaf75.css.map",
+    "main.ec30df18.js.map": "/Drum-Machine/static/js/main.ec30df18.js.map",
+    "453.624d7d80.chunk.js.map": "/Drum-Machine/static/js/453.624d7d80.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41dbaf75.css",
+    "static/js/main.ec30df18.js"
+  ]
+}
